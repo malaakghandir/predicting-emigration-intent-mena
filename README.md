@@ -1,6 +1,6 @@
 # Who Wants to Leave? Predicting Emigration Intent Across the MENA Region Using Machine Learning
 
-A machine learning pipeline predicting emigration intent across MENA countries using Arab Barometer Wave VII survey data — featuring logistic regression, random forest, gradient boosting, and K-means clustering for regional profiling.
+A machine learning pipeline predicting emigration intent across MENA countries using Arab Barometer Wave VII survey data featuring logistic regression, random forest, gradient boosting, and K-means clustering for regional profiling.
 
 ---
 
@@ -31,7 +31,7 @@ The dataset must be downloaded directly from Arab Barometer, as it requires regi
 
 **Coverage:** 26,154 respondents across Algeria, Egypt, Iraq, Jordan, Kuwait, Lebanon, Libya, Mauritania, Morocco, Palestine, Sudan, and Tunisia.
 
-**Target variable:** Q104 — *"Have you ever thought about emigrating from your country?"* (Binary: Yes/No)
+**Target variable:** Q104: *"Have you ever thought about emigrating from your country?"* (Binary: Yes/No)
 
 ### Preprocessing Summary
 

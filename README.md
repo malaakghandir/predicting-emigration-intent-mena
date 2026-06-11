@@ -25,10 +25,7 @@ The central finding: **29.8% of respondents expressed emigration intent**, but t
 
 **Source:** [Arab Barometer Wave VII (2021–2022)](https://www.arabbarometer.org/survey-data/data-downloads/)
 
-The dataset must be downloaded directly from Arab Barometer, as it requires registration. Once downloaded, place the file in the `data/raw/` directory.
-
-> The raw data file is excluded from this repository via `.gitignore` in accordance with Arab Barometer's data use terms.
-
+The dataset must be downloaded directly from Arab Barometer
 **Coverage:** 26,154 respondents across Algeria, Egypt, Iraq, Jordan, Kuwait, Lebanon, Libya, Mauritania, Morocco, Palestine, Sudan, and Tunisia.
 
 **Target variable:** Q104: *"Have you ever thought about emigrating from your country?"* (Binary: Yes/No)
